@@ -20,7 +20,7 @@
  OPTIONS
 
   -s|--sort
-    Sort key of entries in alphabetic order. Output: input_file_name_sorted.bib
+    Sort keys of entries in alphabetic order. Output: input_file_name_sorted.bib
   -k|--keys
     List duplicated keys.
   -e|--entries
