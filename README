@@ -25,3 +25,6 @@
     List duplicated keys.
   -e|--entries
     List duplicated titles and doi numbers.
+
+#TODO: if the line is empty skip
+#TODO: Using awk might be better

@@ -1,5 +1,4 @@
-#TODO: if the line is empty skip
-#Using awk might be better
+#!/bin/bash
 
 fn_input="${1//.bib}"    #input filename
 fn_output=$fn_input"_new.bib"

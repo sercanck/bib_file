@@ -1,3 +1,5 @@
+#!/bin/bash
+
 sort_keys=False     #true: Sort key of entries in alphabetic order. Output: input_sorted.bib 
 check_keys=False    #true: List duplicated keys
 check_entries=False #true: List duplicated titles and doi numbers 
