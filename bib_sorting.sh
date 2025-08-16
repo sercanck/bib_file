@@ -2,12 +2,18 @@ sort_keys=True     #true: Sort key of entries in alphabetic order. Output: input
 check_keys=True    #true: List duplicated keys
 check_entries=True #true: List duplicated titles and doi numbers 
 
-fn_input="refs"    #input filename
+fn_input="$1"    #input filename
 
 ####################################################################
 #####################################################################
 fn_log=$fn_input"_log"
 fn_output=$fn_input"_sorted.bib"
+
+echo "Input file is $fn_input.bib"
+echo "Output file is $fn_output"
+echo "Log file is $fn_log"
+echo "#####################################"
+
 
 if [ "$sort_keys" = True ]; then
   fn_check=$fn_output
