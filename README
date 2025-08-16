@@ -1,0 +1,27 @@
+###bib_generator:
+
+ bash bib_generator.sh input_file_name.bib
+
+ 1- It creates a new bib file named as "input_file_name_new.bib" from entries in input_file_name.bib
+ 2- It renames keys as
+     if it is a book, book_First_authorYear. 
+     else, First_authorYear,
+    
+ 3- It adds affixes "a" "b" "c" "d" "e" "f" "g" "h" in cases of duplicated keys.
+ 4- It removes keywords and abstract fields
+ 5- It does not sort. So, it is recommended that running bib_sorting.sh before and after bib_generator.sh
+ 6- It is not bug-proof. It can resulsts silly output in case of special characters. So, use it carefully.
+    
+
+####bib_sorting: 
+
+ bash bib_sorting.sh input_file_name.bib [options]
+
+ OPTIONS
+
+  -s|--sort
+    Sort key of entries in alphabetic order. Output: input_file_name_sorted.bib
+  -k|--keys
+    List duplicated keys.
+  -e|--entries
+    List duplicated titles and doi numbers.

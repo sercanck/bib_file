@@ -1,17 +1,39 @@
-sort_keys=True     #true: Sort key of entries in alphabetic order. Output: input_sorted.bib 
-check_keys=True    #true: List duplicated keys
-check_entries=True #true: List duplicated titles and doi numbers 
+sort_keys=False     #true: Sort key of entries in alphabetic order. Output: input_sorted.bib 
+check_keys=False    #true: List duplicated keys
+check_entries=False #true: List duplicated titles and doi numbers 
 
-fn_input="$1"    #input filename
-
-####################################################################
-#####################################################################
+fn_input="${1//.bib}"    #input filename
 fn_log=$fn_input"_log"
 fn_output=$fn_input"_sorted.bib"
 
 echo "Input file is $fn_input.bib"
 echo "Output file is $fn_output"
 echo "Log file is $fn_log"
+
+
+while [[ $# -gt 1 ]]; do
+    case "$2" in
+        -s|--sort)
+            sort_keys=True
+            echo "Sort key of entries in alphabetic order. Output: $fn_output."
+            shift 1
+            ;;
+        -k|--keys)
+            check_keys=True
+            echo "List duplicated keys."
+            shift 1
+            ;;
+        -e|--entries)
+            check_entries=True
+            echo "List duplicated titles and doi numbers."
+            shift 1
+            ;;
+         *)
+            echo "Invalid option: $2"
+            exit 1
+            ;;   
+    esac
+done
 echo "#####################################"
 
 

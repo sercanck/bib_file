@@ -1,9 +1,7 @@
-#sort bu kodun işi degil!!!! 
-#duzenlenmis dosyadan uretmek mantıklı.
+#TODO: if the line is empty skip
+#Using awk might be better
 
-#TODO: if: bos satirsa atla
-
-fn_input="$1"    #input filename
+fn_input="${1//.bib}"    #input filename
 fn_output=$fn_input"_new.bib"
 
 echo "Input file is $fn_input.bib"
