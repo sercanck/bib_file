@@ -3,10 +3,14 @@
 
 #TODO: if: bos satirsa atla
 
-
-fn_input="refs"    #input filename
+fn_input="$1"    #input filename
 fn_output=$fn_input"_new.bib"
-#####################
+
+echo "Input file is $fn_input.bib"
+echo "Output file is $fn_output"
+echo "#####################################"
+#############################################################
+
 entry_field_list=( "author","year", "address", "booktitle", "chapter", "doi", "eid", "edition", "editor", "howpublished", "institution",\
                    "isbn", "issn", "journal", "key", "month", "note", "number", "organization", "pages", "publisher", "school",\
                    "series", "title", "type", "url", "volume", "adress", \
